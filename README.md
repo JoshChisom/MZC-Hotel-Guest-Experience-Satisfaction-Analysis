@@ -44,9 +44,11 @@ The dashboard provides insights into guest feedback, satisfaction levels, Net Pr
 - Develop customer retention strategies to strengthen guest loyalty.
 
 ## Tools and Technologies
-- Data Analysis
-- Data Visualization
-- Dashboard Development
+- **SQL:** Data transformation and data cleaning.
+- **Tableau:** Interactive dashboard development, data visualization, and reporting.
+- **DAX (Data Analysis Expressions):** Creating calculated measures and KPIs, including CSAT Score and NPS.
+- **Data Analytics:** Guest satisfaction analysis, demographic analysis, and feedback trend analysis.
+- **Data Visualization:** KPI cards, bar charts, doughnut charts, and trend analysis.
 
 ## Project Outcome
 The dashboard transforms hotel guest feedback into meaningful visual insights, helping management monitor customer satisfaction, evaluate service quality, and make informed decisions to improve the overall guest experience.
